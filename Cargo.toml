@@ -9,7 +9,7 @@ description = "Minimal Win32 plain-text editor"
 memchr = "2"
 
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = [
     "Win32_Foundation",
     "Win32_Graphics_Dwm",
@@ -30,7 +30,7 @@ features = [
 ]
 
 [target.'cfg(windows)'.dev-dependencies.windows-sys]
-version = "0.61"
+version = "0.101"
 features = ["Win32_System_Threading"]
 
 [profile.release]
